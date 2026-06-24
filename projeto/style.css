@@ -1,0 +1,54 @@
+
+
+/*Estilização (cores/design/etc)*/
+body{
+  background-color: burlywood;
+}
+header{
+  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20240812/pngtree-top-view-wood-table-with-calculator-and-notebook-working-desk-at-image_16129717.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center bottom;
+  color: aliceblue;
+  text-shadow: 2px 2px 5px black;
+  font-size: larger;
+}
+h2{
+  background-image: linear-gradient(to left, rgb(145, 103, 56), rgb(137, 137, 218));
+}
+
+/*Formatação*/
+header, nav, h2, #galeria, #video, #jogo{
+  text-align: center;
+}
+
+ul, ol{
+  list-style-position: inside;
+}
+
+img{
+  object-fit: cover;
+}
+
+#tipos img {
+  width: 400px;
+  height: 250px;
+}
+
+/*Criando o Menu Lateral*/
+.menu{
+  display: flex;
+  gap: 10px;
+}
+.menu section{
+  flex: 1;
+}
+.menu aside{
+  width: fit-content;
+  border: solid black 3px;
+  padding: 6px
+}
+.menu a{
+  width: 200px;
+  margin-bottom: 10px;
+}
